@@ -14,7 +14,7 @@
   &nbsp;·&nbsp;
   <a href="#linux"><b>⬇ Установить на Linux</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/W1nq-coder/gnova-music-download/releases/latest/download/Gnova-Android.apk"><b>⬇ Скачать для Android</b></a>
+  <a href="https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.0.1/Gnova-Android.apk"><b>⬇ Скачать для Android</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/W1nq-coder/gnova-music-download/releases/latest">Все файлы</a>
 </p>
@@ -22,6 +22,16 @@
 <p align="center">
   <img src="screenshots/home.webp" width="860" alt="Главная: «Моя волна», артисты и каталог">
 </p>
+
+## Обновление 3.2.0
+
+**Linux и Windows:** офлайн-избранное, эквалайзер, плавные переходы, новинки артистов и исправления интерфейса. [Список изменений и файлы](https://github.com/W1nq-coder/gnova-music-download/releases/tag/v3.2.0).
+
+**Android:** ниже доступна предыдущая подписанная версия. APK 3.2.0 уже собран, но ожидает подписи прежним ключом; новые настольные функции на Android пока не заявляются.
+
+Для экспорта в MP3/FLAC/WAV/M4A/MP4/OGG установите FFmpeg и добавьте его в PATH. Для офлайн-прослушивания он не нужен.
+
+Обновление не содержит чужой медиатеки и не удаляет ваши данные. Устанавливайте поверх предыдущей версии.
 
 ## Что умеет
 
@@ -241,7 +251,7 @@ curl -fsSL https://raw.githubusercontent.com/W1nq-coder/gnova-music-download/mai
 
 Приложения нет в Google Play и RuStore, оно ставится файлом `.apk` прямо с GitHub.
 
-1. Откройте на телефоне [эту ссылку](https://github.com/W1nq-coder/gnova-music-download/releases/latest/download/Gnova-Android.apk), файл `Gnova-Android.apk` (около 12 МБ) скачается в «Загрузки».
+1. Откройте на телефоне [эту ссылку](https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.0.1/Gnova-Android.apk), файл `Gnova-Android.apk` (около 12 МБ) скачается в «Загрузки».
 2. Нажмите на скачанный файл. Телефон скажет, что установка из этого источника запрещена: нажмите **«Настройки»** и включите **«Разрешить установку из этого источника»** для браузера (или менеджера файлов), которым скачивали. Вернитесь назад.
 3. Нажмите **«Установить»**. На телефонах Xiaomi, Redmi и POCO может появиться проверка безопасности: выберите **«Установить всё равно»**.
 4. Откройте Gnova Music. На Android 13 и новее разрешите уведомления: в них живёт плеер.
@@ -334,7 +344,7 @@ an endless "My wave" mix. No ads, no account, no tracking.
 - **Linux (x86_64, glibc 2.35+):**
   `curl -fsSL https://raw.githubusercontent.com/W1nq-coder/gnova-music-download/main/install.sh | bash`
 - **Android 8.0+:** download
-  [Gnova-Android.apk](https://github.com/W1nq-coder/gnova-music-download/releases/latest/download/Gnova-Android.apk),
+  [Gnova-Android.apk](https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.0.1/Gnova-Android.apk),
   tap it and allow installing from your browser when asked (on Xiaomi choose *Install anyway*).
   The app is not on Google Play. To keep music playing in the background, turn off battery
   optimisation for Gnova Music (see the Android section above). Local files on the phone are not supported yet.
