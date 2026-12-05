@@ -14,7 +14,7 @@
   &nbsp;·&nbsp;
   <a href="#linux"><b>⬇ Установить на Linux</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.0.1/Gnova-Android.apk"><b>⬇ Скачать для Android</b></a>
+  <a href="https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.2.0/Gnova-Android.apk"><b>⬇ Скачать для Android</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/W1nq-coder/gnova-music-download/releases/latest">Все файлы</a>
 </p>
@@ -27,11 +27,11 @@
 
 **Linux и Windows:** офлайн-избранное, эквалайзер, плавные переходы, новинки артистов и исправления интерфейса. [Список изменений и файлы](https://github.com/W1nq-coder/gnova-music-download/releases/tag/v3.2.0).
 
-**Android:** ниже доступна предыдущая подписанная версия. APK 3.2.0 уже собран, но ожидает подписи прежним ключом; новые настольные функции на Android пока не заявляются.
+**Android:** доступен APK 3.2.0 с обновлённым ядром и новым постоянным ключом подписи. Для перехода удалите старую версию и установите новую. **Удаление стирает локальную медиатеку и настройки.** Новые настольные функции эквалайзера, офлайн-интерфейса и ленты релизов пока не перенесены на Android.
 
 Для экспорта в MP3/FLAC/WAV/M4A/MP4/OGG установите FFmpeg и добавьте его в PATH. Для офлайн-прослушивания он не нужен.
 
-Обновление не содержит чужой медиатеки и не удаляет ваши данные. Устанавливайте поверх предыдущей версии.
+Пакеты не содержат чужой медиатеки. На Linux и Windows устанавливайте поверх предыдущей версии. Для Android прочитайте инструкцию по обновлению ниже.
 
 ## Что умеет
 
@@ -251,7 +251,7 @@ curl -fsSL https://raw.githubusercontent.com/W1nq-coder/gnova-music-download/mai
 
 Приложения нет в Google Play и RuStore, оно ставится файлом `.apk` прямо с GitHub.
 
-1. Откройте на телефоне [эту ссылку](https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.0.1/Gnova-Android.apk), файл `Gnova-Android.apk` (около 12 МБ) скачается в «Загрузки».
+1. Откройте на телефоне [эту ссылку](https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.2.0/Gnova-Android.apk), файл `Gnova-Android.apk` скачается в «Загрузки».
 2. Нажмите на скачанный файл. Телефон скажет, что установка из этого источника запрещена: нажмите **«Настройки»** и включите **«Разрешить установку из этого источника»** для браузера (или менеджера файлов), которым скачивали. Вернитесь назад.
 3. Нажмите **«Установить»**. На телефонах Xiaomi, Redmi и POCO может появиться проверка безопасности: выберите **«Установить всё равно»**.
 4. Откройте Gnova Music. На Android 13 и новее разрешите уведомления: в них живёт плеер.
@@ -263,8 +263,15 @@ curl -fsSL https://raw.githubusercontent.com/W1nq-coder/gnova-music-download/mai
 
 ### Обновление
 
-Скачайте новый `Gnova-Android.apk` и установите поверх старого. Медиатека и настройки сохранятся: все версии
-подписаны одним ключом.
+Для перехода со старой версии на 3.2.0:
+
+1. Сохраните нужные сведения о любимых треках и плейлистах перед удалением.
+2. Удалите старую версию Gnova Music.
+3. Скачайте новый APK по ссылке выше и установите его.
+
+**При удалении приложения стираются его локальная медиатека, история и настройки. Автоматическое восстановление не гарантируется. Если эти данные нельзя потерять, пока сохраните старую версию.**
+
+Переустановка нужна из-за смены ключа подписи. Новый ключ сохранён для следующих обновлений — при использовании этого же ключа их можно будет устанавливать поверх 3.2.0.
 
 ### Если музыка останавливается в фоне
 
@@ -284,16 +291,16 @@ curl -fsSL https://raw.githubusercontent.com/W1nq-coder/gnova-music-download/mai
 - Есть: поиск и ссылки SoundCloud, «Моя волна» («Знакомое» и «Новое»), страницы артистов и альбомов, любимое, плейлисты,
   история, текст песен с перемоткой по строке, очередь, перемешивание и повтор, скорость, таймер сна, тёмная и светлая
   тема, акценты, русский и английский язык, статистика прослушивания.
-- Пока нет: воспроизведения файлов с памяти телефона, эквалайзера и настройки шрифтов. Это есть только в версии для компьютера.
+- Пока нет: воспроизведения файлов с памяти телефона, настольного офлайн-избранного, ленты новых релизов, эквалайзера и настройки шрифтов. Это есть только в версии для компьютера.
 - Некоторые платные треки SoundCloud отдаёт только 30-секундным фрагментом. Это ограничение самого сервиса, так же и на компьютере.
 - Если провайдер замедляет картинки SoundCloud, обложки приходят в уменьшенном размере.
 
 ### Проверка подписи
 
-Все версии подписаны одним ключом. SHA-256 отпечаток сертификата:
+Версия 3.2.0 подписана новым постоянным ключом. SHA-256 отпечаток сертификата:
 
 ```
-21:86:19:06:4F:EC:DE:A4:9E:CD:72:0B:9C:A0:BD:74:44:4C:8D:71:8B:C5:33:53:B0:77:E0:E0:5B:31:B7:5F
+2C:3E:66:83:A1:71:A8:52:2C:57:54:F0:C0:36:78:BF:FD:A3:7A:04:61:E9:0F:7B:49:0E:00:EA:6E:42:D6:82
 ```
 
 Проверить скачанный файл можно командой `apksigner verify --print-certs Gnova-Android.apk`. Если отпечаток другой,
@@ -344,11 +351,13 @@ an endless "My wave" mix. No ads, no account, no tracking.
 - **Linux (x86_64, glibc 2.35+):**
   `curl -fsSL https://raw.githubusercontent.com/W1nq-coder/gnova-music-download/main/install.sh | bash`
 - **Android 8.0+:** download
-  [Gnova-Android.apk](https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.0.1/Gnova-Android.apk),
+  [Gnova-Android.apk](https://github.com/W1nq-coder/gnova-music-download/releases/download/v3.2.0/Gnova-Android.apk),
   tap it and allow installing from your browser when asked (on Xiaomi choose *Install anyway*).
   The app is not on Google Play. To keep music playing in the background, turn off battery
   optimisation for Gnova Music (see the Android section above). Local files on the phone are not supported yet.
 - **macOS:** not yet.
+
+**Android upgrade to 3.2.0:** uninstall the previous app, then install the new APK. Uninstalling erases the local library, history and settings. This release uses a new signing key. Desktop EQ and offline UI features are not included in the Android app.
 
 All your data stays on your device.
 </details>
