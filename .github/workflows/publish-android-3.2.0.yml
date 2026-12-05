@@ -20,7 +20,7 @@ jobs:
           assert hashlib.sha256(data).hexdigest() == 'd67858654c8d12367ffaec282444de7ca174f78f86bf675e7dd87e207bd3786f'
           z=zipfile.ZipFile(io.BytesIO(data))
           allowed={'Gnova-Android.apk','certificate.txt','package.txt','SHA256SUMS-Android.txt'}
-          assert set(z.namelist()) == allowed, z.namelist()
+          assert set(z.namelist()) == allowed | {'Gnova-Android.apk.idsig'}, z.namelist()
           for name in allowed:
               pathlib.Path(name).write_bytes(z.read(name))
           p=pathlib.Path('package.txt').read_text()
